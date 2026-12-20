@@ -1,0 +1,147 @@
+
+.appointment-dashboard {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f4f7fc;
+}
+
+.appointment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.appointment-header h1 {
+  color: #172554;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.appointment-header p {
+  color: #64748b;
+}
+
+.refresh-btn {
+  padding: 11px 22px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.appointment-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.05);
+  border-left: 5px solid;
+}
+
+.stat-card h3 {
+  font-size: 15px;
+  color: #64748b;
+}
+
+.stat-card h2 {
+  font-size: 32px;
+  margin-top: 12px;
+  font-weight: 750;
+}
+
+.stat-card.blue {
+  border-color: #2563eb;
+}
+
+.stat-card.yellow {
+  border-color: #eab308;
+}
+
+.stat-card.green {
+  border-color: #16a34a;
+}
+
+.stat-card.red {
+  border-color: #dc2626;
+}
+
+.appointment-table-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.05);
+}
+
+.appointment-table-card h2 {
+  margin-bottom: 22px;
+  color: #172554;
+  font-size: 22px;
+}
+
+.appointment-table-card th {
+  background: #f1f5f9;
+  color: #334155;
+  padding: 15px;
+}
+
+.appointment-table-card td {
+  padding: 15px;
+  vertical-align: middle;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 900px) {
+  .appointment-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .appointment-dashboard {
+    padding: 18px;
+  }
+
+  .appointment-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .appointment-header h1 {
+    font-size: 24px;
+  }
+
+  .appointment-stats {
+    grid-template-columns: 1fr;
+  }
+}
