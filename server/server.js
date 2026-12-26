@@ -27,10 +27,11 @@ app.use(
     origin: [
       "http://localhost:5173",
       "https://kaleidoscopic-sunburst-363d79.netlify.app/login",
-      process.env.CLIENT_URL
-    ].filter(Boolean),
+      /^https:\/\/[a-z0-9-]+--kaleidoscopic-sunburst-363d79\.netlify\.app$/,
+    ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
     allowedHeaders: ["Content-Type", "Authorization"],
+    credentials: true,
   })
 );
 
