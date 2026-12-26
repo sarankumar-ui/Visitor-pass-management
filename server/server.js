@@ -11,7 +11,7 @@ dotenv.config();
 const app = express();
 const port = process.env.PORT || 4000;
 
-app.use(express.json());
+// app.use(express.json());
 
 // app.use(
 //   cors({
@@ -26,7 +26,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://kaleidoscopic-sunburst-363d79.netlify.app/login",
+      "https://kaleidoscopic-sunburst-363d79.netlify.app",
       /^https:\/\/[a-z0-9-]+--kaleidoscopic-sunburst-363d79\.netlify\.app$/,
     ],
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
