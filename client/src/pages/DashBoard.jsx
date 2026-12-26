@@ -2,7 +2,7 @@
 import { Link } from "react-router-dom";
 import { useAuth } from "../context/useAuth";
 import Navbar from "../components/layout/Navbar";
-import "./Dashboard.css";
+import "./DashBoard.css";
 
 export default function Dashboard() {
   const { user } = useAuth();

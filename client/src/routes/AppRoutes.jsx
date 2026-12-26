@@ -15,7 +15,7 @@ import Unauthorized from "../pages/auth/Unauthorized";
 import ProtectedRoute from "./ProtectedRoute";
 
 
-import Dashboard from "../pages/Dashboard.jsx";
+import Dashboard from "../pages/DashBoard.jsx";
 
 
 import VisitorRegistration from "../pages/visitors/VisitorRegistration";
