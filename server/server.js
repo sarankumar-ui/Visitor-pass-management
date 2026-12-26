@@ -26,6 +26,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
+      "https://kaleidoscopic-sunburst-363d79.netlify.app/login",
       process.env.CLIENT_URL
     ].filter(Boolean),
     methods: ["GET", "POST", "PUT", "DELETE", "PATCH"],
