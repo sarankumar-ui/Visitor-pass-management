@@ -235,4 +235,4 @@ npm qrcode.react
 
 The frontend communicates with the Express backend using Axios.
 
-
+Live Link:- https://kaleidoscopic-sunburst-363d79.netlify.app/login
